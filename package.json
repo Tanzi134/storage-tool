@@ -1,0 +1,21 @@
+{
+  "name": "storage-tool",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "server": "node server.js",
+    "start": "vite build && node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1194.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.5"
+  }
+}
